@@ -1,0 +1,101 @@
+# ==========================================
+# 1. DATOS Y ARCHIVOS PESADOS (Crucial)
+# ==========================================
+# Evita subir datasets pesados o información sensible a Git
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.json
+*.jsonl
+*.sqlite
+*.sqlite3
+*.db
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.rds
+*.rda
+*.RData
+
+# Carpetas comunes de almacenamiento de datos
+data/
+datos/
+datasets/
+raw/
+processed/
+interim/
+external/
+
+# ==========================================
+# 2. CREDENCIALES Y CONFIGURACIÓN SENSIBLE
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+credentials.json
+config_local.py
+
+# ==========================================
+# 3. JUPYTER NOTEBOOKS Y REPORTES
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.nbconvert.ipynb
+
+# ==========================================
+# 4. ENTORNOS VIRTUALES Y DEPENDENCIAS
+# ==========================================
+# Python
+venv/
+.venv/
+env/
+ENV/
+.conda/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# R
+.Rproj.user/
+.Rhistory
+.Rapp.history
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/staging/
+
+# ==========================================
+# 5. MODELOS ENTRENADOS Y SALIDAS
+# ==========================================
+models/
+modelos/
+outputs/
+*.onnx
+*.pt
+*.pth
+*.pb
+
+# ==========================================
+# 6. SISTEMA OPERATIVO Y EDITORES (IDEs)
+# ==========================================
+# macOS / Windows / Linux
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# VS Code / PyCharm
+.vscode/
+.idea/
