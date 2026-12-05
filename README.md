@@ -6,6 +6,7 @@ Encargo: [Vías ] Equipo: [@Miguel2961 (Capitán del repo) · @yongcastanoh (Dom
 
 ❓ La pregunta
 ¿Cuándo es más probable que haya muertos?
+
 💡 El hallazgo
 [La respuesta en una frase con su número. Ejemplo: "Un atropello tiene 7 veces más probabilidad de terminar con muertos que un choque."]
 
